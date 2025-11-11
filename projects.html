@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects • Your Name</title>
+  <meta name="description" content="Selected projects by Your Name.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Logo">
+      <span class="title">Your Name</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section aria-labelledby="work">
+      <h1 id="work">Projects</h1>
+      <div class="card-grid">
+        <article id="project-a" class="card">
+          <h3>Project A</h3>
+          <p>A short summary of what the project does, the stack used, and your role.</p>
+          <ul class="small">
+            <li>Role: Developer/Designer</li>
+            <li>Tech: HTML, CSS, JS</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Project B</h3>
+          <p>What problem did it solve? What was the impact?</p>
+          <ul class="small">
+            <li>Role: Full‑stack</li>
+            <li>Tech: React, Node.js</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Project C</h3>
+          <p>Any interesting challenges or results?</p>
+          <ul class="small">
+            <li>Role: Backend</li>
+            <li>Tech: Java, Spring Boot</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+  <div class="container foot">
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    <p class="small">Built with semantic HTML5 &amp; vanilla CSS.</p>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+</body>
+</html>

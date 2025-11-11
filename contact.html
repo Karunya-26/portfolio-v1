@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact • Your Name</title>
+  <meta name="description" content="Contact form to reach Your Name. (No backend yet)">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Logo">
+      <span class="title">Your Name</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section aria-labelledby="contact">
+      <h1 id="contact">Contact</h1>
+      <p class="small">This form is static only; it won’t send messages without a backend. You can wire it later to services like Netlify Forms or Formspree.</p>
+      <form class="form" action="#" method="post" onsubmit="alert('This is a static demo form and does not submit.'); return false;">
+        <div class="row">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="jane@example.com" required>
+          </div>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Let's collaborate">
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+        </div>
+        <div>
+          <button class="btn primary" type="submit">Send Message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer>
+  <div class="container foot">
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    <p class="small">Built with semantic HTML5 &amp; vanilla CSS.</p>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+</body>
+</html>

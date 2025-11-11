@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home • Your Name</title>
+  <meta name="description" content="Personal portfolio of Your Name — developer/designer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Logo">
+      <span class="title">Your Name</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="small">Hello, I'm</p>
+        <h1>Your Name — Developer & Designer</h1>
+        <p>I build clean, accessible, and responsive web experiences. Below are some highlighted projects and links to learn more about me.</p>
+        <div class="cta">
+          <a class="btn primary" href="projects.html">View Projects</a>
+          <a class="btn" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+      <div>
+        <img class="responsive" src="assets/images/logo.png" alt="Profile or hero image placeholder">
+      </div>
+    </section>
+
+    <section aria-labelledby="highlights">
+      <h2 id="highlights">Highlights</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Project A</h3>
+          <p>Short description of a recent project. What problem did it solve? What tools did you use?</p>
+          <p><a class="btn" href="projects.html#project-a">See details</a></p>
+        </article>
+        <article class="card">
+          <h3>Technical Skills</h3>
+          <p>HTML, CSS, JavaScript, React, Node.js, Java, Spring Boot, and more.</p>
+        </article>
+        <article class="card">
+          <h3>Writing</h3>
+          <p>Occasional blog posts about web dev tips, performance, and accessibility.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+  <div class="container foot">
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    <p class="small">Built with semantic HTML5 &amp; vanilla CSS.</p>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+</body>
+</html>

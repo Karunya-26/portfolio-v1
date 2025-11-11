@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About • Your Name</title>
+  <meta name="description" content="About Your Name — background, skills, and interests.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Logo">
+      <span class="title">Your Name</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section aria-labelledby="aboutme">
+      <h1 id="aboutme">About Me</h1>
+      <article>
+        <p>I'm a web developer focused on building accessible, performant, and delightful interfaces. I enjoy solving real-world problems with clean code and simple UX.</p>
+        <p>When I'm not coding, I like reading, sketching UI ideas, and learning new technologies.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Frontend</h3><p>HTML5, CSS3, JavaScript (ES6+), React</p></article>
+        <article class="card"><h3>Backend</h3><p>Node.js, Express, Java (Spring Boot)</p></article>
+        <article class="card"><h3>Tools</h3><p>Git & GitHub, VS Code, Figma</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>
+  <div class="container foot">
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    <p class="small">Built with semantic HTML5 &amp; vanilla CSS.</p>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+</body>
+</html>
